@@ -1,0 +1,47 @@
+.board{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,40px);
+    grid-template-rows: repeat(auto-fill,40px);
+}
+.block{
+  
+    border:2px solid black;
+}
+.snake {
+  background: linear-gradient(135deg, #7c5cff, #b69cff);
+  border-radius: 6px;
+  box-shadow: inset 0 0 4px rgba(255, 255, 255, 0.4),
+              0 0 6px rgba(124, 92, 255, 0.6);
+  transition: background 0.1s ease;
+}
+
+
+.snake:first-child {
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  box-shadow: 0 0 8px rgba(255, 122, 24, 0.9);
+}
+
+.food {
+  background: radial-gradient(circle at 30% 30%, #4fd1ff, #0a3d62);
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(79, 209, 255, 0.9);
+  animation: pulse 1s infinite ease-in-out;
+}
+
+.restart {
+  padding: 10px 20px;
+  background: #7c5cff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.restart:hover {
+  background: #5a3fff;
+}
+
+.hidden {
+  display: none;
+}  but inter face should be same use variable sin css if neededi tshould be same as tsilwind
